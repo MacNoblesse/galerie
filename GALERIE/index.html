@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="row">
+            <div class="column">
+                <img src="spy.png" alt="spy X Family" onclick="myFunction(this)">
+            </div>
+            <div class="column">
+                <img src="dan.png" alt="Dandadan" onclick="myFunction(this)">
+            </div>
+            <div class="column">
+                <img src="danmachi.png" alt="danmachi" onclick="myFunction(this)">
+            </div>
+            <div class="column">
+                <img src="kimetsu.png" alt="Demon Slayer" onclick="myFunction(this)">
+            </div>
+        </div>
+        <div class="container">
+            <span class="closebtn" onclick="this.parentElement.style.display='none' ">&times;</span> <!-- &times; pour Afficher la croix-->
+            <img src="" id="expandedImg">
+            <div id="imgtext"></div>
+        </div>
+</main>
+    <script src="script.js"></script>
+</body>
+</html>

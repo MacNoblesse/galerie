@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.5s;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #04aa6d;
+}
+main{
+    width: 50%;
+    background-color: #fff;
+    border-radius: 6px;
+    height: fit-content; /*s'adapte au contenu */
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+}
+.column{
+    margin: 10px;
+    display: flex;
+    width: 25%;
+}
+.column img{
+    opacity: 0.8;
+    cursor: pointer;
+    height: 100px;
+    width: 100%;
+    border-radius: 6px;
+}
+
+.column img:hover{
+    opacity: 1;
+}
+.container{
+    position: relative;
+    display: none;
+    width: 100%;
+    overflow: hidden; /*Les elents a l'interieur ne le depassent pas*/
+    padding: 10px;
+    padding-top: 0;
+    padding-bottom: 5px;
+    animation:  anim 1s ease-in-out forwards;
+}
+@keyframes anim{
+    0%{
+        width: 0;
+    }
+}
+
+.container img{
+    width: 100%;
+}
+#imgtext{
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    font-size: 90px;
+    font-weight: bold;
+    color: #fff;
+}
+.closebtn{
+    position: absolute;
+    top: 10px;
+    color: #fff;
+    right: 20px;
+    font-size: 45px;
+    cursor: pointer;
+    border: none;
+}
+#expandedImg{
+    height: 400px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+}
